@@ -1,0 +1,35 @@
+databaseChangeLog:
+  - changeSet:
+      id: 3
+      author: Arun
+      changes:
+        - createTable:
+            tableName: interviews
+            columns:
+
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+
+              - column:
+                  name: candidate_id
+                  type: BIGINT
+
+              - column:
+                  name: scheduled_time
+                  type: TIMESTAMP
+
+              - column:
+                  name: duration_minutes
+                  type: INT
+
+              - column:
+                  name: status
+                  type: VARCHAR(50)
+
+              - column:
+                  name: mode
+                  type: VARCHAR(50)
